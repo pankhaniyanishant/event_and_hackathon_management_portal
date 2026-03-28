@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "910194270184",
+    "project_id": "hackathon-portal-5a6d7",
+    "storage_bucket": "hackathon-portal-5a6d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910194270184:android:7be99fa01078a27ad7ce5d",
+        "android_client_info": {
+          "package_name": "com.example.event_and_hackathon_management_portal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAewm6TLUVWw77_QJuwZ5iTXHQXpjJKXZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
